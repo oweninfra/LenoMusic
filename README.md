@@ -1,5 +1,5 @@
 # 2026.12.31晚上跨年夜更新，修复一些已知bug
-#欢迎大家一起更新，早日实现纯粹的音乐软件
+# 欢迎大家一起更新，早日实现纯粹的音乐软件
 # LenoMusic 3.2
 
 简洁的手机音乐播放器，已适配 Android、iPhone 和鸿蒙。打开就是歌单和下载，搜歌、导歌单、听每日推荐都很顺手。有问题欢迎在 [Issues](https://github.com/oweninfra/LenoMusic/issues) 反馈。
